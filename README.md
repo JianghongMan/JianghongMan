@@ -4,7 +4,7 @@ I’m a data scientist with 4+ years of experience, currently on the Care Manage
 
 ## What I’m building
 
-**[Memorable Poker Dual](https://github.com/JianghongMan/memorable-poker-dual)** is a two-player browser game that combines a card memory challenge with poker hand building. In my spare time, I enjoy turning game ideas into playable prototypes and plan to grow this into a collection of small games.
+**[Memorable Poker Dual](https://github.com/JianghongMan/memorable-poker-dual)** is a two-player browser game that combines a card memory challenge with poker hand building. In my spare time, I enjoy turning game ideas into playable prototypes and keep them in my [Game Collection](https://github.com/JianghongMan/game-collection).
 
 ## Selected experience
 
